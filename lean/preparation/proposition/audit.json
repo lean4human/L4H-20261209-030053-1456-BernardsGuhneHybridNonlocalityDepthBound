@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The case k=m=2 is included. Equation (28) excludes the singleton case in its accompanying text.",
+      "clause": "cell-sizes",
+      "conclusion": "For each such pair the corresponding full n-party functional has the stated greatest value.",
+      "definitions": "Natural numbers with explicit lower bounds represent all allowed integer cell sizes.",
+      "dependencies": "Section II, Eq. (11), and §III.F, Eq. (28).",
+      "hypotheses": "Exactly two disjoint cells with each size at least two.",
+      "nonvacuity": "The smallest permitted pair (2,2) has four settings per cell and admits constant sign functions.",
+      "quantifiers": "Every pair of integers k,m>1 is included, with n=k+m.",
+      "scope_and_credit": "The count of parties follows from the partition model of Bernards and Gühne.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The reduction applies to equal and unequal cell sizes.",
+      "clause": "hybrid-responses",
+      "conclusion": "Linearity reduces the hybrid convex hull to deterministic scores. Symmetry makes the same maximum valid for all partitions of those sizes.",
+      "definitions": "Integer units are exactly the signs ±1, returned as the product of a cell's outcomes on its entire setting string.",
+      "dependencies": "Section II, Eqs. (9)–(11), and permutation invariance of Eq. (28).",
+      "hypotheses": "Communication within a cell is unrestricted. The cells are local relative to each other.",
+      "nonvacuity": "Any sign function is realizable as a cell product by delegating that sign to one output and giving the remaining outputs +1.",
+      "quantifiers": "The score bounds all pairs of deterministic cell response functions.",
+      "scope_and_credit": "The convex hull and signalling convention are those of Bernards and Gühne. The stated reduction identifies the Lean optimization domain.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The all-false string contributes zero. For positive weight, natural division by two in the sign gives the ceiling of half the weight.",
+      "clause": "functional",
+      "conclusion": "The double sum of weighted cell products agrees term for term with Eq. (28).",
+      "definitions": "The Hamming distances count occurrences of setting 2. The coefficient is the integer weight times the sign given by 1+(weight+1)/2 in the exponent.",
+      "dependencies": "Section III.A, Eqs. (15)–(16), and §III.F, Eq. (28).",
+      "hypotheses": "Settings 1 and 2 are encoded by false and true.",
+      "nonvacuity": "At weight one the sign and coefficient are both +1, as in Eq. (28).",
+      "quantifiers": "Every Boolean setting string for the two cells is summed once.",
+      "scope_and_credit": "Bernards and Gühne introduce the weighted Bell family.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For k=m=2 the value is 16, as in Eq. (24). The m=2 result also covers k=2 after interchanging the cells.",
+      "clause": "greatest-value",
+      "conclusion": "The maximum is exactly n·2^(n−2).",
+      "definitions": "IsGreatest gives membership in the range of scores and an upper bound on that range.",
+      "dependencies": "Eq. (28), §V and Appendix C. The fixed upstream result has a definitionally equal claim.",
+      "hypotheses": "The size hypotheses ensure n≥4, so n−2 in the natural exponent equals the ordinary difference.",
+      "nonvacuity": "Appendix C Eqs. (C10)–(C13) supply an attaining strategy for every allowed pair.",
+      "quantifiers": "For each k,m≥2, one pair of functions attains the bound and every pair of functions satisfies it.",
+      "scope_and_credit": "Fabian Bernards and Otfried Gühne proposed the classical bound in arXiv:2205.04250v1 (2022). The frozen source cites v2 (2023), which gives the attaining strategy for k,m>1, proves the upper bound for m=2 and reports numerical checks through 20 parties. TrureTuring's HybridMerminDepthBound.result at 150fa8326d7ceb83d193426db10090878718f520 gives the full Lean proof.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "ed0153d93509d01b7842d85af3e26308c389386f259e598c6517ad7f1cc50b89",
+  "repository": "lean4human/L4H-20261209-030053-1456-BernardsGuhneHybridNonlocalityDepthBound",
+  "reviewer_operation": "site-review-QA2epZUzKPDjkfkn_ZC8C5tQgM0op5qEblAhBdgT-0A",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The frozen English manuscript and Chinese publication fields agree with v2 on the setting strings, coefficient, hybrid locality, size quantifiers and greatest value. The Lean target includes every setting string and all cell responses, with both maximum membership and universal boundedness. The paper establishes attainment for the whole range and the upper bound for m=2. The published conjecture asks for the remaining upper bound, which the pinned Lean theorem covers.",
+  "source_digest": "da401e9d4fd7d68f3459de6aebbee877c36d3ca39f48f52075220e858fa984f0",
+  "target_id": "proposition"
+}

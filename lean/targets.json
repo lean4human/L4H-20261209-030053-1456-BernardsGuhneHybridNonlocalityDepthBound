@@ -24,6 +24,30 @@
           "value": "求出任意两个组大小对应的经典锐界，可以确定该 Bell 泛函排除两个组均至少有两方的经典混合模型所需的阈值，且这个阈值与各方的分组方式无关。"
         }
       },
+      "review": {
+        "boundary_cases": "The zero-weight summand vanishes. At k=m=2 the bound is 16. The hypotheses match the source's exclusion of singleton cells.",
+        "correspondence": {
+          "conclusion": "The value n·2^(n−2) is attained and bounds every admissible score above, for n=k+m.",
+          "correspondence": "The full correlator of each deterministic pair is the product of the two cell signs. Convexity and relabelling transfer the optimum to the hybrid model. The Hamming weights and signs agree with Eq. (28), and IsGreatest specifies both extremum clauses.",
+          "definitions": "The model in Eqs. (9)–(11) treats each cell as a single system. The distinct setting strings in Eqs. (15)–(16) correspond bijectively to pairs of Boolean strings of lengths k and m.",
+          "hypotheses": "Every pair of sizes k,m≥2, with two settings and dichotomic outcomes at every party and unrestricted responses within either cell.",
+          "reviewer": "site-review-QA2epZUzKPDjkfkn_ZC8C5tQgM0op5qEblAhBdgT-0A",
+          "scope": "The classical sharp bound of Eq. (28) for two cells each of size at least two.",
+          "source_statement": "Fabian Bernards and Otfried Gühne, Bell inequalities for nonlocality depth, arXiv:2205.04250v2, Eq. (28) in §III.F (p. 5), §V (p. 8) and Appendix C (pp. 9–10)."
+        },
+        "dependencies": "The frozen Mathlib environment supplies the finite sum and Hamming distance. The source model reduction uses linearity and party permutations. The separate fixed upstream theorem settles the resulting finite target uniformly.",
+        "domains": "Fin k and Fin m index the two cells. Bool encodes their settings and ℤˣ encodes the signs of the cell products.",
+        "evidence": {
+          "audit_sha256": "dbbd3ca4750a09e7c7b02881dad8ec8415eb43fd285a01b4cc479089c160b574",
+          "owner_pull_request": 1,
+          "proposal_sha256": "ed0153d93509d01b7842d85af3e26308c389386f259e598c6517ad7f1cc50b89"
+        },
+        "nonvacuity": "Appendix C supplies one admissible strategy attaining the value for every allowed size pair.",
+        "preparer": "site-publication-0f6c6ec0b6bda1b1e7187e609f0a5231c8725d24",
+        "reviewer": "site-review-QA2epZUzKPDjkfkn_ZC8C5tQgM0op5qEblAhBdgT-0A",
+        "source_sha256": "da401e9d4fd7d68f3459de6aebbee877c36d3ca39f48f52075220e858fa984f0",
+        "target_digest": "ca41a44640fa6b8becf01d8a88ef9b69d9da999eabc694df82b78dd47e0a95aa"
+      },
       "source": {
         "authors": [
           "Fabian Bernards",
@@ -35,7 +59,7 @@
         "revision": "0f6c6ec0b6bda1b1e7187e609f0a5231c8725d24",
         "sha256": "da401e9d4fd7d68f3459de6aebbee877c36d3ca39f48f52075220e858fa984f0"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "ca41a44640fa6b8becf01d8a88ef9b69d9da999eabc694df82b78dd47e0a95aa"
     }
   }
