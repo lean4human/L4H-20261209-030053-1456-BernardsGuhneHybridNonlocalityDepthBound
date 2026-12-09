@@ -9,5 +9,34 @@
   "harness_revision": "3c7feca4c5b3db77c2eb837228d8c3240ce17095",
   "repository": "lean4human/L4H-20261209-030053-1456-BernardsGuhneHybridNonlocalityDepthBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $n=k+m$ with integers $k,m>1$. Each of the $n$ parties has two measurement settings, labelled $1$ and $2$, and outcomes in $\\{-1,1\\}$. For a setting string $s$, let $E(s)$ be the expectation of the product of all $n$ outcomes. Define\n\n$$F_n(E)=\\sum_{\\ell=1}^{n}(-1)^{1+\\lceil\\ell/2\\rceil}\\ell\\sum_{s\\in\\{1,2\\}^{n},\\,|\\{i:s_i=2\\}|=\\ell} E(s).$$\n\nFor the classical $(k,m)$ hybrid model, is the maximum of $F_n(E)$ exactly $n2^{n-2}$ for every such pair $(k,m)$? This asks for a universal upper bound and an attaining model for each pair. Appendix C exhibited attainment for all these pairs and proved the upper bound when $m=2$. The paper checked the bound numerically through $20$ parties and conjectured the upper bound in general.",
+          "title": "Bernards–Gühne conjecture on the sharp classical hybrid bound for nonlocality depth (Eq. 28)",
+          "value": "An exact bound for every pair of cell sizes specifies the threshold at which this Bell functional rules out every classical hybrid model with two groups of at least two parties, independently of how those parties are assigned to the groups."
+        },
+        "zh": {
+          "statement": "设整数 $k,m>1$，令 $n=k+m$。每一方有两个测量设置，记为 $1,2$，测量结果取值于 $\\{-1,1\\}$。对设置串 $s$，记 $E(s)$ 为全部 $n$ 方测量结果乘积的期望。定义\n\n$$F_n(E)=\\sum_{\\ell=1}^{n}(-1)^{1+\\lceil\\ell/2\\rceil}\\ell\\sum_{s\\in\\{1,2\\}^{n},\\,|\\{i:s_i=2\\}|=\\ell} E(s).$$\n\n对每一对这样的 $(k,m)$，经典 $(k,m)$ 混合模型上 $F_n(E)$ 的最大值是否恰为 $n2^{n-2}$？即对每一对 $(k,m)$ 都要求证明上界，并给出达到上界的模型。附录 C 对所有这些 $(k,m)$ 构造了等号模型，并证明了 $m=2$ 时的上界。论文对至多 $20$ 方的情形进行了数值检验，并把一般上界作为猜想提出。",
+          "title": "Bernards–Gühne 关于非局域性深度混合模型经典锐界的猜想（式 (28)）",
+          "value": "求出任意两个组大小对应的经典锐界，可以确定该 Bell 泛函排除两个组均至少有两方的经典混合模型所需的阈值，且这个阈值与各方的分组方式无关。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Fabian Bernards",
+          "Otfried Gühne"
+        ],
+        "locator": "arXiv:2205.04250v2, §III.F, Eq. (28), PDF p. 5, and §V, PDF p. 8. Model in §II, Eqs. (9)–(11), and permutation convention in §III.A, Eqs. (15)–(16).",
+        "path": "README.md",
+        "prior_credit": "Fabian Bernards and Otfried Gühne gave an attaining strategy for all k,m>1 in Appendix C, Eqs. (C10)–(C13), proved the upper bound for m=2 in Eqs. (C14)–(C15) and the following argument, and reported numerical checks through 20 parties in §III.F. TrureTuring's HybridMerminDepthBound.result proves the exact maximum for every k,m≥2 at the separately cited fixed revision.",
+        "revision": "0f6c6ec0b6bda1b1e7187e609f0a5231c8725d24",
+        "sha256": "da401e9d4fd7d68f3459de6aebbee877c36d3ca39f48f52075220e858fa984f0"
+      },
+      "state": "preparing",
+      "target_digest": "ca41a44640fa6b8becf01d8a88ef9b69d9da999eabc694df82b78dd47e0a95aa"
+    }
+  }
 }
